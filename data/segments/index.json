@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T07:34:47.897187+00:00",
+  "generated_at": "2026-12-27T08:09:51.674449+00:00",
   "source": "SNCF Réseau — formes des lignes du RFN",
-  "pairs_total": 5496,
-  "pairs_routed": 4774,
-  "pairs_skipped": 487,
+  "pairs_total": 5500,
+  "pairs_routed": 4777,
+  "pairs_skipped": 488,
   "pairs_failed": 235,
   "bridge_max_m": 120,
   "shards": [
